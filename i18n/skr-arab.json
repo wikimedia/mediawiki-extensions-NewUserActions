@@ -1,10 +1,12 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
 	"newuseractions-desc": "نویں ورتݨ آلے دی روز دے کم دی چال",
 	"newuseractions-userpage-template": "سانچہ:نویں ورتݨ آلے دا ورقہ",
+	"newuseractions-userpage-summary": "[[Template:New user page]] توں ابتدائی مواد۔",
 	"newuseractions-editor": "نویں ورتݨ آلے دے کم"
 }
